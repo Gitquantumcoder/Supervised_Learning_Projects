@@ -72,7 +72,11 @@ cd Scratch_implementation_kNN
 pip install -r requirements.txt
 jupyter notebook knn_regressor_scratch.ipynb
 ```
+## 👤 Author
 
+**Afzal**  
+BTech — Computer Science  
+*Supervised ML Project*
 ---
 
 ## 📝 Notes
